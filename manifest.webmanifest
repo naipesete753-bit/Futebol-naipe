@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "NAIPE — Futebol de Campo",
+  "short_name": "NAIPE",
+  "description": "Monte seu clube fictício e jogue futebol de campo em uma liga original.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08110f",
+  "theme_color": "#08110f",
+  "icons": [
+    {
+      "src": "./assets/crest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
